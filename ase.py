@@ -14,7 +14,7 @@ placeholder = st.empty()
 while True:
     agora = datetime.now(fuso_brasilia)
     with placeholder.container():
-        for nome, alvo in [("🕯️⏳ 18/12/2026 às 17h", data_1), ("⏳☣️ 23/12/2026 às 17h", data_2)]:
+        for nome, alvo in [("18/12/2026 às 17h 🕯️⏳", data_1), ("23/12/2026 às 17h⏳☣️ ", data_2)]:
             diff = alvo - agora
             dias = diff.days
             horas, resto = divmod(diff.seconds, 3600)
