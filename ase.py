@@ -20,7 +20,7 @@ while True:
             horas, resto = divmod(diff.seconds, 3600)
             minutos, segundos = divmod(resto, 60)
             st.metric(
-                label=f"inté {nome}",
+                label=f"{nome}",
                 value=f"{dias}d {horas:02d}h {minutos:02d}m {segundos:02d}s"
             )
     time.sleep(1)
