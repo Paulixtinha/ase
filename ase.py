@@ -14,7 +14,7 @@ placeholder = st.empty()
 while True:
     agora = datetime.now(fuso_brasilia)
     with placeholder.container():
-        for nome, alvo in [("Contagem da Vegas: 18/12/2026 às 00h 🕯️⏳", data_1), ("Contagem do prefeito filhadaput23/12/2026 às 17h⏳☣️ ", data_2)]:
+        for nome, alvo in [("Contagem da Vegas: 18/12/2026 às 00h 🕯️⏳", data_1), ("Contagem do prefeito filhadaput 24/12/2026 às 13h⏳☣️ ", data_2)]:
             diff = alvo - agora
             dias = diff.days
             horas, resto = divmod(diff.seconds, 3600)
